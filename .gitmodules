@@ -29,5 +29,5 @@
 
 [submodule "libdragon"]
 	path = libdragon
-	url = https://github.com/DragonMinded/libdragon.git
+	url = https://github.com/n64brew/libdragon.git
 	branch = preview
